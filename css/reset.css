@@ -90,3 +90,15 @@ body {
 .btn:hover {
     transform: translateY(-3px) scale(1.03)
 }
+
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 35px;
+    
+}
+.logo img{
+    width: 35px;
+    
+}
