@@ -1,0 +1,58 @@
+.hero {
+    text-align: center;
+    padding: 200px 0 100px ;
+
+}
+
+.hero h1 {
+    font-size: clamp(2.2rem, 6vw, 5.2rem);
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    color: var(--muted);
+    max-width: 620px;
+    margin: 0 auto 32px;
+    font-size: 1.4rem;
+}
+
+.proof {
+    margin-top: 22px;
+    font-size: 1.5rem;
+    color: var(--muted);
+}
+
+.stars{
+    color: #f6f5fb;
+}
+
+/* ===== IMAGEM DE FUNDO DO HERO ===== */
+.hero {
+    /* position: relative; */
+    overflow: hidden;
+    isolation: isolate;
+    
+}
+
+.bgimgs {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    mask-image: radial-gradient(ellipse at center, #000 20%, transparent 80%);
+    
+}
+
+.bgimg {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 100%;
+    height: auto;
+    transform: translate(-50%, -50%);
+    opacity: 5%;
+}
+
+
+
