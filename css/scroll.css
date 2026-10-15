@@ -14,23 +14,25 @@
 }
 
 .hscroll h2{
-    padding: 0 40px;
+    padding: 0 50px;
     font-size: clamp(1.6rem, 4vw, 2.4rem);
-    
+    margin-bottom: 24px;
 
 }
 
 .track{
     display: flex;
     gap: 24px;
-    padding: 0 40px;
+    padding: 0 50px;
     width: max-content;
     will-change: transform;
+    
 }
 
 .icon{
     width: 150px;
     display: flex; 
+
 }
 
 .panel{
