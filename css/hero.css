@@ -8,6 +8,8 @@
     font-size: clamp(2.2rem, 6vw, 5.2rem);
     line-height: 1.1;
     margin-bottom: 20px;
+
+    
 }
 
 .hero p {
@@ -15,6 +17,7 @@
     max-width: 620px;
     margin: 0 auto 32px;
     font-size: 1.4rem;
+    
 }
 
 .proof {

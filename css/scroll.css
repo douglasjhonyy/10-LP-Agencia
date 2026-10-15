@@ -1,0 +1,70 @@
+.hscroll{
+    position: relative;
+}
+
+.sticky{
+    position: sticky;
+    top: 0;
+    /* height: 100vh; */
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    
+}
+
+.hscroll h2{
+    padding: 0 40px;
+    font-size: clamp(1.6rem, 4vw, 2.4rem);
+    
+
+}
+
+.track{
+    display: flex;
+    gap: 24px;
+    padding: 0 40px;
+    width: max-content;
+    will-change: transform;
+}
+
+.icon{
+    width: 150px;
+    display: flex; 
+}
+
+.panel{
+    width: min(78vw, 420px);
+    min-height: 300px;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 24px;
+    padding: 16px;
+       
+}
+
+.panel .n{
+    font-size: 3.5rem;
+    font-weight: 800;
+    opacity: .9;
+}
+
+.panel h3{
+    font-size: 1.5rem;
+    margin: 8px 0;
+}
+
+.panel p{
+    color: var(--muted);
+    font-size: 1.05rem;
+}
+
+.bar{
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    height: 5px;
+    width: 0;
+    background: linear-gradient(90deg,var(--brand),var(--brand2));
+}
+
