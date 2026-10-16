@@ -1,0 +1,33 @@
+.stats{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+    padding: 90px 0 40px;
+    text-align: center;
+
+}
+
+.stats b{
+    display: block;
+    font-size: 2rem;
+}
+
+.stats span{
+    color: var(--muted);
+}
+
+blockquote{
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 24px;
+    padding: 32px;
+    font-size: 1.15rem;
+    margin: 30px 0 90px;
+}
+
+blockquote small{
+    display: block;
+    margin-top: 12px;
+    color: var(--muted);
+}
+
