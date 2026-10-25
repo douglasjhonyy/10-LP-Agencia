@@ -1,4 +1,4 @@
-.cta{
+.cta {
     background: var(--card);
     border: 1px solid var(--line);
     border-radius: 28px;
@@ -7,24 +7,30 @@
     margin-bottom: 60px;
 }
 
-.cta h2{
+.cta h2 {
     font-size: clamp(1.6rem, 4vw, 2.4rem);
     margin-bottom: 10px;
 }
 
-.cta p{
+.cta p {
     color: var(--muted);
     margin-bottom: 24px;
 }
 
-.cta input{
+.cta input {
     padding: 14px 18px;
     border-radius: 999px;
     border: 1px solid var(--line);
     background: var(--bg);
     color: var(--text);
     font-size: 1rem;
-    width:min(100%, 300px) ;
+    width: min(100%, 300px);
     margin: 0 6px 12px;
 }
 
+footer {
+    text-align: center;
+    color: var(--muted);
+    padding: 30px 20px;
+    font-size: .95rem
+}
