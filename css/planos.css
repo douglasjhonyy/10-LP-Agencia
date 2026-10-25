@@ -11,11 +11,6 @@
     transition: 1s;
 }
 
-.plan .top {
-    border: 2px solid var(--brand);
-    transform: scale(1.03);
-}
-
 .plan .price {
     font-size: 2.2rem;
     font-weight: 800;
